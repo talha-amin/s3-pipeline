@@ -108,26 +108,3 @@ python pipeline.py
 ```
 
 ---
-
-## Security Notes
-
-- Credentials are loaded from `.env` — never hardcoded
-- `.env` is in `.gitignore` — never committed
-- IAM user has only `AmazonS3FullAccess` — principle of least privilege
-- All S3 buckets have public access blocked
-
----
-
-## What I'd Add Next
-
-- Schedule with AWS Lambda + EventBridge for automated daily runs
-- Add SNS notification on pipeline failure
-- Extend to read from S3 into a Pandas/SQL analytics layer (connecting to the [campaign analytics project](https://github.com/talhaamin026/campaign-analytics))
-- Add Parquet output format for Databricks compatibility
-
----
-
-## Author
-
-**Talha Amin** — MSc Visual Computing, Otto-von-Guericke University Magdeburg
-[linkedin.com/in/talhaamin026](https://linkedin.com/in/talhaamin026) · talhaamin026@gmail.com
